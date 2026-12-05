@@ -1,0 +1,38 @@
+body {
+    margin: 0 50px;
+    font-family: "Poppins", sans-serif;
+}
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+}
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+#resortCarousel {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#resortCarousel img {
+    height: 450px;
+    object-fit: cover;
+    border-radius: 15px;
+}
